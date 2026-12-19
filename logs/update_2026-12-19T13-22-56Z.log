@@ -1,0 +1,5 @@
+2026-12-19T13:22:56Z INFO Logging to /tmp/logs/update_2026-12-19T13-22-56Z.log.
+2026-12-19T13:22:56Z INFO Update usage-dandiset-path-to-asset-size (base directory /tmp).
+2026-12-19T13:23:02Z INFO Processing 20 Dandisets with unresolved content IDs.
+2026-12-19T13:23:08Z INFO Resolved 847466 of 850056 content IDs.
+2026-12-19T13:23:11Z INFO Wrote 847466 records to /tmp/derivatives/usage_dandiset_path_to_asset_size.zarr in 0.1 min (peak memory 1400 MiB).
